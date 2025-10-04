@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Management System</title>
+  <link rel="stylesheet" href="1.css" />
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside id="sidebar">
+    <div class="logo">
+      <div class="logo-box">CMS</div>
+      <div>
+        <h1>College CMS</h1>
+        <p>Admin panel</p>
+      </div>
+    </div>
+
+    <nav>
+      <button onclick="setActive('dashboard')" class="nav-btn">Dashboard</button>
+      <button onclick="setActive('students')" class="nav-btn">Students</button>
+      <button onclick="setActive('courses')" class="nav-btn">Courses</button>
+      <button onclick="setActive('attendance')" class="nav-btn">Attendance</button>
+      <button onclick="setActive('settings')" class="nav-btn">Settings</button>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+   <body>
+  <!-- Welcome Dialog -->
+  <div class="overlay" id="welcomeBox">
+    <div class="dialog">
+      <h2>Welcome to the College Management System</h2>
+      <button onclick="enterSite()">Enter</button>
+    </div>
+  </div>
+
+  <!-- Your existing project content -->
+  <div id="mainContent" style="display:none;">
+    <!-- Your current website code goes here -->
+  </div>
+</body>
+
+  <div class="main">
+    <!-- Header -->
+    <header>
+      <input id="searchInput" placeholder="Search students, courses..." />
+      <div class="admin">
+        <div class="avatar">A</div>
+        <div>
+          <div class="name">Admin</div>
+          <div class="role">College</div>
+        </div>
+      </div>
+    </header>
+
+    <main id="mainContent">
+      <!-- Dynamic Content Goes Here -->
+    </main>
+  </div>
+
+  <script src="1.js"></script>
+</body>
+</html>
